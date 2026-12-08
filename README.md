@@ -1,6 +1,6 @@
 <p align="center">
   <img 
-    src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=600&size=38&pause=1000&color=F75C7E&center=true&vCenter=true&width=650&lines=Hey%2C+I%E2%80%99m+Ronny+Chouhan"
+    src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=600&size=38&pause=1000&color=F75C7E&center=true&vCenter=true&width=650&lines=Hey%2C+I%E2%80%99m+Sujit+Chouhan"
     alt="Ronny Chouhan"
   />
 </p>
